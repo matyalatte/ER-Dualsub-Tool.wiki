@@ -15,7 +15,8 @@ You need to install Yabber to run the dualsub tool.
 
 ## Notes
 - Your language might not be able to show other languages.<br>
-  If so, Try `Swap fmg files` option and other display languages.<br>
+  If so, try `Swap fmg files` option and other display languages.<br>
   (If it won't work, you need to mod font data. But I don't know how to do.)
-- If you want to check the text data, use `Remain intermediate files` option. You can get xml files.
+- If you want to check the text data, use `Remain intermediate files` option.<br>
+  You can get xml files.
 
